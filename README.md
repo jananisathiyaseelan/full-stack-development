@@ -1,2 +1,1 @@
-hello,git!
-Update done by collaborator
+This Git lab demonstrates collaboration by Student B.
