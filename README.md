@@ -1,3 +1,1 @@
-This line is edited by Student A
-Update done by collaborator
-
+This line is resolved after merge conflict
