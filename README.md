@@ -1,1 +1,1 @@
-This Git lab demonstrates collaboration by Student B.
+This line is edited by Student B
